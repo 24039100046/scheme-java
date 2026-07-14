@@ -1,3 +1,5 @@
+(define (atom? x) (not (pair? x)))
+
 (define (caar x)
   (car (car x)))
 (define (cadr x)
@@ -84,3 +86,20 @@
       `(() ())
       `(,(cons (car (car pairs)) (car (zip (cdr pairs)))) ,(cons (cadr (car pairs))
                                                                  (cadr (zip (cdr pairs)))))))
+
+;; ── Test cases ──
+(print "enumerate: ")
+(print (enumerate '(a b c d)))
+(newline)
+
+(print "caar: ")
+(print (caar '((1 2) 3 4)))
+(newline)
+
+(print "cadr: ")
+(print (cadr '(1 2 3 4)))
+(newline)
+
+(print "cddr: ")
+(print (cddr '(1 2 3 4)))
+(newline)
