@@ -1,0 +1,30 @@
+# === Maven Build Output ===
+target/
+
+# === IDE ===
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# === CodeBuddy ===
+.codebuddy/
+
+# === OS Generated ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# === Java ===
+*.class
+hs_err_pid*
+
+# === Logs ===
+*.log
